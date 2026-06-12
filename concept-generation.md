@@ -7,3 +7,8 @@
 | 3 | Tight sealing of the cap | Capping mechanism |
 | 4 | Fast and accurate operation | Motor-driven rotation |
 | 5 | Safe operation | Control and monitoring system |
+
+
+## 4.3 Morphological Chart
+<img width="485" height="235" alt="image" src="https://github.com/user-attachments/assets/ff7918a5-0a21-4049-b36a-876cf5164553" />
+
