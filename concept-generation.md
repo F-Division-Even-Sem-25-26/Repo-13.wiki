@@ -8,6 +8,8 @@
 | 4 | Fast and accurate operation | Motor-driven rotation |
 | 5 | Safe operation | Control and monitoring system |
 
+## 4.2 Function tree
+<img width="428" height="269" alt="image" src="https://github.com/user-attachments/assets/42cb0f38-1f84-45e3-beca-8762930eaf7a" />
 
 ## 4.3 Morphological Chart
 
