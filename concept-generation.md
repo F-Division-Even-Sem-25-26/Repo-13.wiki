@@ -36,4 +36,5 @@ Serial No. | Subfunctions | Concept 1 | Concept 2 | Concept 3 | Concept 4
 6 | Frame structure | Aluminium frame | Cast iron frame | Steel frame | Welded frame
 7 | Power source | - | - | Electricity | Battery
 
+<img width="385" height="398" alt="image" src="https://github.com/user-attachments/assets/e97cb97e-aa50-4eae-9f1d-f050d66062e1" />
 
