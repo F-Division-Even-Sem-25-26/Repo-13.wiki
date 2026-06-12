@@ -22,10 +22,7 @@ Serial No | Subfunctions | Means 1 | Means 2 | Means 3 | Means 4
 6 | Frame structure | Steel frame | Aluminium frame | Cast iron frame | Plastic body
 7 | Power source | Battery | Electricity | - | -
 
-</body></html><!--EndFragment-->
-</body>
-</html>
-<img width="485" height="235" alt="image" src="https://github.com/user-attachments/assets/ff7918a5-0a21-4049-b36a-876cf5164553" />
+
 
 ## 4.4 Generated concept
-<img width="873" height="127" alt="image" src="https://github.com/user-attachments/assets/10f049ef-2393-4dfd-996b-41eef2e4a70e" />
+
